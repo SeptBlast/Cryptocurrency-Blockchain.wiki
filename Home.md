@@ -1,4 +1,5 @@
-# Step By Step Explanation of the Structure of Blockchain
+# Cryptocurrency Using Blockchain
+Step By Step Explanation of the Structure of Blockchain
 
 ## Create the Block Class
 
